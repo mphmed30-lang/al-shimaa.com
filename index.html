@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منصة الشيماء التعليمية</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>مرحباً بكم في منصة الشيماء</h1>
+        <p>لتأسيس اللغة العربية والقرآن الكريم</p>
+        <button id="openFormBtn">سجل كطالب</button>
+    </div>
+
+    
+    <div id="formModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2>نموذج تسجيل الطلاب</h2>
+            <form id="studentForm">
+                <label for="studentName">الاسم الثلاثي:</label>
+                <input type="text" id="studentName" required placeholder="اكتب اسمك هنا">
+
+                <label>اختر المواد:</label>
+                <div class="checkbox-group">
+                    <label><input type="checkbox" name="subject" value="اللغة العربية"> اللغة العربية</label>
+                    <label><input type="checkbox" name="subject" value="القرآن الكريم"> القرآن الكريم</label>
+                </div>
+
+                <button type="submit">إرسال عبر واتساب</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
